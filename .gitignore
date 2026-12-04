@@ -1,0 +1,23 @@
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Uploaded reports and private data
+uploads/
+*.pdf
+*.png
+*.jpg
+*.jpeg
+
+# IDE and OS files
+.vscode/
+.DS_Store
